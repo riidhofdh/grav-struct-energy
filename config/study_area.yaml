@@ -18,12 +18,16 @@ study_area:
 crs:
   geographic: EPSG:4326
   # UTM Zone 48S mencakup sisi barat hingga 108 BT
-  # Ubah ke EPSG:32749 jika fokus beralih ke timur 108 BT
   projected: EPSG:32748
 
 icgem:
+  input_file: data/raw/icgem/xgm2019e_jabar_csb.gdf
   model_name: XGM2019e_2159
+  topography_model: REQ_TOPO_2015_plusGRS80
+  functional: gravity_anomaly_csb
+  max_degree: 2190
   grid_step_deg: 0.05
-  # Sesuaikan dengan nilai tepat pada header berkas unduhan
-  reference_ellipsoid: WGS84
+  reference_ellipsoid: GRS80
   tide_system: zero_tide
+  unit: mgal
+  zero_degree_term: included
