@@ -1,0 +1,22 @@
+name: grav-struct-energy
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - numpy
+  - scipy
+  - pandas
+  - xarray
+  - netcdf4
+  - geopandas
+  - rasterio
+  - rioxarray
+  - shapely
+  - pyproj
+  - harmonica
+  - verde
+  - boule
+  - pygmt
+  - pyyaml
+  - matplotlib
+  - jupyterlab

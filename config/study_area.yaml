@@ -1,0 +1,29 @@
+project_name: grav-struct-energy
+
+study_area:
+  name: Jawa Barat
+  # Area inti analisis dan tampilan peta akhir
+  focus_bbox:
+    lon_min: 106.3
+    lon_max: 108.8
+    lat_min: -7.9
+    lat_max: -5.9
+  # Area unduhan ditambah penyangga sekitar 0.7 derajat
+  download_bbox:
+    lon_min: 105.5
+    lon_max: 109.5
+    lat_min: -8.6
+    lat_max: -5.2
+
+crs:
+  geographic: EPSG:4326
+  # UTM Zone 48S mencakup sisi barat hingga 108 BT
+  # Ubah ke EPSG:32749 jika fokus beralih ke timur 108 BT
+  projected: EPSG:32748
+
+icgem:
+  model_name: XGM2019e_2159
+  grid_step_deg: 0.05
+  # Sesuaikan dengan nilai tepat pada header berkas unduhan
+  reference_ellipsoid: WGS84
+  tide_system: zero_tide
