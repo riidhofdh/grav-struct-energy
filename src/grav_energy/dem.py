@@ -177,6 +177,9 @@ def save_pygmt_nc(da: xr.DataArray, out_path: Path) -> None:
     if rename_map:
         out = out.rename(rename_map)
     out = out.sortby("lat", ascending=True).sortby("lon", ascending=True).transpose("lat", "lon")
+    out = out.copy(deep=False)
+    out.attrs = {k: v for k, v in out.attrs.items() if k != "_FillValue"}
+    out.encoding = {k: v for k, v in out.encoding.items() if k != "_FillValue"}
     out.to_netcdf(out_path)
 
 
