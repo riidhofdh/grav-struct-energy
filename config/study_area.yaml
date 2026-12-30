@@ -31,3 +31,11 @@ icgem:
   tide_system: zero_tide
   unit: mgal
   zero_degree_term: included
+
+filters:
+  # Ketinggian upward continuation dalam meter untuk memisahkan tren regional
+  upward_continuation_height_m: 20000
+  # Penyaring tambahan sebelum turunan vertikal (0 = tanpa penghalusan awal)
+  deriv_smooth_height_m: 0
+  # Jumlah sel penyangga refleksi untuk menekan efek tepi FFT
+  pad_cells: 20
