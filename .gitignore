@@ -14,3 +14,7 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .env
+
+outputs/gis/jabar_geothermal_gravity_stats.csv
+
+outputs/gis/jabar_screening_points_stratified.csv
