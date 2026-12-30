@@ -47,3 +47,14 @@ dem:
   altitude_deg: 45
   elevation_contours_m: [500, 1000, 2000]
   source_label: GMT Earth Relief 03s (SRTM)
+
+screening:
+  elev_split_m: 500
+  tdr0_decay_km: 10.0
+  norm_percentiles: [5, 95]
+  class_percentiles: [40, 70, 85]
+  weights_screen:
+    thdr: 0.25
+    tdr0: 0.25
+    res_neg: 0.25
+    elev: 0.25
