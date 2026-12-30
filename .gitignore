@@ -1,0 +1,16 @@
+# Abaikan isi data mentah dan olahan, tetapi simpan struktur folder dan METADATA.md
+data/raw/**
+!data/raw/**/
+!data/raw/**/.gitkeep
+!data/raw/**/METADATA.md
+data/processed/**
+!data/processed/**/
+!data/processed/**/.gitkeep
+
+# Keluaran raster atau vektor berat dan cache Python
+outputs/gis/*.tif
+outputs/gis/*.gpkg
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
