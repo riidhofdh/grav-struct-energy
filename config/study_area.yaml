@@ -39,3 +39,11 @@ filters:
   deriv_smooth_height_m: 0
   # Jumlah sel penyangga refleksi untuk menekan efek tepi FFT
   pad_cells: 20
+
+dem:
+  input_dir: data/raw/demnas
+  target_res_m: 250
+  azimuth_deg: 315
+  altitude_deg: 45
+  elevation_contours_m: [500, 1000, 2000]
+  source_label: GMT Earth Relief 03s (SRTM)
